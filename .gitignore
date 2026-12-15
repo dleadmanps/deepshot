@@ -1,0 +1,6 @@
+# Godot
+.godot/
+/android/
+# Reference images pulled for inspiration: third-party, not ours to redistribute
+references/
+*.tmp

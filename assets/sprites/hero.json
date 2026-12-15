@@ -1,0 +1,98 @@
+{ "frames": [
+   {
+    "filename": "hero 0.aseprite",
+    "frame": { "x": 0, "y": 0, "w": 12, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 12, "h": 16 },
+    "sourceSize": { "w": 12, "h": 16 },
+    "duration": 600
+   },
+   {
+    "filename": "hero 1.aseprite",
+    "frame": { "x": 12, "y": 0, "w": 12, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 12, "h": 16 },
+    "sourceSize": { "w": 12, "h": 16 },
+    "duration": 600
+   },
+   {
+    "filename": "hero 2.aseprite",
+    "frame": { "x": 24, "y": 0, "w": 12, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 12, "h": 16 },
+    "sourceSize": { "w": 12, "h": 16 },
+    "duration": 90
+   },
+   {
+    "filename": "hero 3.aseprite",
+    "frame": { "x": 36, "y": 0, "w": 12, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 12, "h": 16 },
+    "sourceSize": { "w": 12, "h": 16 },
+    "duration": 90
+   },
+   {
+    "filename": "hero 4.aseprite",
+    "frame": { "x": 48, "y": 0, "w": 12, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 12, "h": 16 },
+    "sourceSize": { "w": 12, "h": 16 },
+    "duration": 90
+   },
+   {
+    "filename": "hero 5.aseprite",
+    "frame": { "x": 60, "y": 0, "w": 12, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 12, "h": 16 },
+    "sourceSize": { "w": 12, "h": 16 },
+    "duration": 90
+   },
+   {
+    "filename": "hero 6.aseprite",
+    "frame": { "x": 72, "y": 0, "w": 12, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 12, "h": 16 },
+    "sourceSize": { "w": 12, "h": 16 },
+    "duration": 100
+   },
+   {
+    "filename": "hero 7.aseprite",
+    "frame": { "x": 84, "y": 0, "w": 12, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 12, "h": 16 },
+    "sourceSize": { "w": 12, "h": 16 },
+    "duration": 60
+   },
+   {
+    "filename": "hero 8.aseprite",
+    "frame": { "x": 96, "y": 0, "w": 12, "h": 16 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 12, "h": 16 },
+    "sourceSize": { "w": 12, "h": 16 },
+    "duration": 60
+   }
+ ],
+ "meta": {
+  "app": "http://www.aseprite.org/",
+  "version": "1.3.18.6-dev",
+  "image": "hero.png",
+  "format": "RGBA8888",
+  "size": { "w": 108, "h": 16 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "idle", "from": 0, "to": 1, "direction": "forward", "color": "#000000ff" },
+   { "name": "run", "from": 2, "to": 5, "direction": "forward", "color": "#000000ff" },
+   { "name": "air", "from": 6, "to": 6, "direction": "forward", "color": "#000000ff" },
+   { "name": "thrust", "from": 7, "to": 8, "direction": "forward", "color": "#000000ff" }
+  ]
+ }
+}
